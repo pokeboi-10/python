@@ -1,0 +1,1 @@
+# python initgit add README.mdgit commit -m first commitgit branch -M maingit remote add origin https://github.com/pokeboi-10/python.gitgit push -u origin main
